@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tunnamic.TradeFree - Free Forex eBook</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7f8;
+      color: #333;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #1a73e8;
+    }
+    p {
+      font-size: 16px;
+    }
+    input[type="email"] {
+      padding: 10px;
+      width: 80%;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #1a73e8;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #155ab6;
+    }
+    .thank-you {
+      display: none;
+      margin-top: 20px;
+      color: green;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Download Your Free Forex eBook</h1>
+    <p>Start your trading journey with <strong>10 Forex Strategies Every Beginner Must Know</strong>.</p>
+    <p>This free guide is brought to you by <strong>Tunnamic.TradeFree</strong>.</p>
+
+    <form 
+      action="https://send.pageclip.co/qtb8dd45muOrdV3BQV8HigzkV9ARktnA/Leadcaptureform"
+      method="POST"
+      class="pageclip-form"
+    >
+      <input type="email" name="email" placeholder="Enter your email" required />
+      <button type="submit" class="pageclip-form__submit">
+        Get the Free eBook
+      </button>
+    </form>
+
+    <div class="thank-you" id="thankYouMessage">
+      Thank you for subscribing! <br/>
+      <a href="https://drive.google.com/uc?export=download&id=1g6RXAFcHiRE8K23Qe6ZxeDHbIKfDCWB5" target="_blank">👉 Click here to download your eBook</a>
+    </div>
+
+    <p style="margin-top: 30px;">
+      Ready to practice what you learn? <br/>
+      <a href="https://one.exnesstrack.org/a/c_48ja2d6psq" target="_blank">Start Trading with Exness</a>
+    </p>
+  </div>
+
+  <script src="https://s.pageclip.co/v1/pageclip.js" charset="utf-8"></script>
+  <script>
+    document.querySelector(".pageclip-form").addEventListener("submit", function(e) {
+      e.preventDefault();
+      Pageclip.send(this, {}, function(error, response) {
+        if (error) {
+          alert("There was an error submitting your form.");
+          console.error(error);
+        } else {
+          document.querySelector(".pageclip-form").style.display = "none";
+          document.getElementById("thankYouMessage").style.display = "block";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
